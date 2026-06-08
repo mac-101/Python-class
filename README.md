@@ -1,1 +1,3 @@
-## These a python course am running at techrise
+# CLASS A PROJECT 
+# All project are to be pushed here
+# ADD HERE

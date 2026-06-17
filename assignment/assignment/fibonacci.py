@@ -1,24 +1,9 @@
-b(n):
-    a = 0
-    b =1
-    if n<= 0:
-        print('')
+n = int(input("Enter the number of terms: "))
 
-    elif n == 1:
-        print(a)
-    else:                
-        # my_fibseq = [a, b]
-        print(a, b, end=' ')
-        for i in range(2, n):
-            c = a + b
-            a = b
-            b = c
-            print(c, end=' ')
+a, b = 0, 1
 
+print("Fibonacci Sequence:")
 
-
-fib_num = int(input('Enter the number you wish to check: '))
-
-
-print('the fibonacci sequence is: ', end='')
-fib(fib_num)
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a + b

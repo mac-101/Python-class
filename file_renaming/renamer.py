@@ -1,6 +1,6 @@
 import os
 
-folder_path = r"C:\Users\HomePC\Documents\PythonClass\file renaming\images"
+folder_path = r"C:\Users\HomePC\Documents\PythonClass\file_renaming\images"
 
 files = [
     f for f in os.listdir(folder_path)
